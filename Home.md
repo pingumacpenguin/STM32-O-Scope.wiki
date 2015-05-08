@@ -4,7 +4,7 @@ Welcome to the STM32-O-Scope wiki.
 
 This little project was inspired by [Ray Burnette's $10 Oscilloscope](http://www.hackster.io/rayburne/10-arduino-o-scope).... which in turn came about as a result of efforts to [port the STM32F103 series microcontrollers to the Arduino IDE environment. ](http://stm32duino.com/index.php)
 
-Don't expect a full multi-megaherz scope like the Rigol in the background to emerge on this page, the STM32F103 ADC is only capable of a theoretical maximum resolution of 2MHz and the current software using the Arduino analogRead() function on the STMF103 can only manage about 7us conversion times due to other software overheads. 
+Don't expect a full multi-megaherz scope like the Rigol in the background of the image above, to emerge on this page, the STM32F103 ADC is only capable of a theoretical maximum resolution of 2MHz and the current software using the Arduino analogRead() function on the STMF103 can only manage about 7us conversion times due to other software overheads. 
 ![STM32-O-Scope ](https://lh3.googleusercontent.com/-QxQ-r_ugjAI/VU0YNt8MV0I/AAAAAAAACJw/UC8S4WsNTLc/w777-h583-no/IMG_0327.JPG)
 
 It would be possible to get 2MHz from the ADC, but that would require a little more effort. Furthermore if we can manage 2MHz (or even 1MHz) we can observe i2c and similar serial protocols. 
