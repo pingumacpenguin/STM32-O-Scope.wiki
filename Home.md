@@ -12,4 +12,6 @@ It would be possible to get 2MHz from the ADC, but that would require a little m
 
 Mainly though, this project aims to show of what is possible with the STM32F103C8T6 which is available for a few dollars in a number of PCB formats on line.
 
-What the scope can do so far... trigger, scale the input, change timebase, sample 6K analog samples per event, hold the image, and spit out the samples on the USB serial port. 
+What the scope can do so far?.. Trigger, scale the input, change timebase, sample 6K analog samples per event, hold the image, and spit out the samples on the USB serial port. 
+
+What can't it do? Well, the triggering requires more work, the sampling should be changed to use DMA and its speed increased to the maximum possible rate, and as it stands, it is limited to relatively low signal levels as the attenuator is a simple 1M Ohm resistor. However for pocket money prices it is a pretty useful educational and practical tool. 
