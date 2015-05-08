@@ -11,3 +11,5 @@ Don't expect a full multi-megaherz scope like the Rigol in the background of the
 It would be possible to get 2MHz from the ADC, but that would require a little more effort. Furthermore if we can manage 2MHz (or even 1MHz) we can observe i2c and similar serial protocols. 
 
 Mainly though, this project aims to show of what is possible with the STM32F103C8T6 which is available for a few dollars in a number of PCB formats on line.
+
+What the scope can do so far... trigger, scale the input, change timebase, sample 6K analog samples per event, hold the image, and spit out the samples on the USB serial port. 
