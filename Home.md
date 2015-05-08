@@ -14,4 +14,4 @@ Mainly though, this project aims to show of what is possible with the STM32F103C
 
 What the scope can do so far?.. Trigger, scale the input, change timebase, sample 6K analog samples per event, hold the image, and spit out the samples on the USB serial port. 
 
-What can't it do? Well, the triggering requires more work, the sampling should be changed to use DMA and its speed increased to the maximum possible rate, and as it stands, it is limited to relatively low signal levels as the attenuator is a simple 1M Ohm resistor. However for pocket money prices it is a pretty useful educational and practical tool. 
+What can't it do? Well, the triggering requires more work, the sampling should be changed to use DMA and its speed increased to the maximum possible rate, and as it stands, it is limited to relatively low signal levels as the attenuator is a simple 1M Ohm resistor. However considering the pocket money price it is a pretty useful educational and practical tool. 
