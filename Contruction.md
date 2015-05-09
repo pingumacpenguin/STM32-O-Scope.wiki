@@ -45,4 +45,4 @@ The LCD backlight should be connected to whatever signal is appropriate, some bo
 
 The analog input is on pin PB0 and a test signal (PWM approx 500Hz) is on PB1 
 
-NOTE: The free hamburger give away toy ["O"](https://www.youtube.com/watch?v=MyqZf8LiWvM) is optional. 
+NOTE: The free hamburger give away toy ["O"](https://www.youtube.com/watch?v=MyqZf8LiWvM) is optional. No endorsement of the STM-O-Scope by any third party, burger manufacturer or otherwise is implied. This build will not allow you to shoot lasers from your eyes.  
