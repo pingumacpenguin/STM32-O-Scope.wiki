@@ -17,6 +17,8 @@ Bill of materials.
 
 6) The sketch from [here](https://github.com/pingumacpenguin/STM32-O-Scope). 
 
+7) Suitable [wire to hook it all up.](http://www.ebay.com/itm/New-20cm-20pcs-Female-to-Female-2-54mm-1P-1P-Dupont-Cabl-Color-Jumper-Wire-/391026523902?pt=LH_DefaultDomain_0&hash=item5b0aff3efe) 
+
 Optional.
 
 A [probe](http://www.ebay.com/itm/P6100-DC-100MHz-Oscilloscope-Scope-Clip-Probe-100MHz-For-Tektronix-HP-new-SC-/251751686304?pt=LH_DefaultDomain_0&hash=item3a9d91e0a0) and a [BNC Socket](http://www.ebay.com/itm/BNC-KE-Female-50-ohm-BNC-Socket-All-Copper-For-Welding-Pcb-Board-good-quality-/231533735993?pt=LH_DefaultDomain_0&hash=item35e87c7039).
@@ -45,7 +47,7 @@ SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
 
 SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 
-...and of course a red wire for the 3v3 supply and a black for GND 
+...and of course a (red) wire for the display 3v3 supply and a (black) wire for GND.
 
 The LCD backlight should be connected to whatever signal is appropriate, some board have a transistor to drive the backlight, others don't. NOTE: If your display does not have a transistor to control the backlight, the pins on the STM32F103 can't directly drive the 80mA required for the LEDs at full brightness, but will manage about 40% duty cycle on a PWM pin, this obviously makes for a dimmer display. 
 
