@@ -1,0 +1,16 @@
+How to construct an STM32-O-Scope. 
+
+Bill of materials. 
+
+1) Any STM32F103XXXX board will be suitable, but if you want to keep costs down, go for the STM32F103C8XX series as they are [available for around $5 US - shipped from China](http://www.ebay.com/sch/i.html?_sacat=0&_nkw=stm32f103+board&_sop=15&_frs=1) - the "maple mini" boards are a few cents more but they have more flash. 
+
+2) Any ILI9341 based 240 x 320 display (actually other displays would work, but you would need to change the code to suit). [Ebay Search](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=ILI9341&_sop=15) 
+   The board I built the prototype with has a touch panel, but I haven't added touch to the build (yet). 
+
+3) A 1 Meg Ohm resistor. This gives an attenuation of approximately 50% so if the STM32 ADC voltage is 3.3V we can measure up to around 6.6V - the exact attenuation will depend on a number of factors, so assume a full range of 0 to 6V for the input and you should be safe. 
+
+4) A programmer for your STM32 - I used an ST-Link V2 clone available from the usual suspects, but you can also use a 3.3V USB serial adapter. 
+
+5) The latest build of the Arduino STM32 software see [here](http://stm32duino.com/index.php?sid=6935d3fbf586537989c56f11ac8e2b66) for details. 
+
+6) The sketch from here. 
