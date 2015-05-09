@@ -21,16 +21,16 @@ Construction consists of wiring up the STM board to the programmer and the displ
 
 I used the following wiring colours for the display.
 
-// Additional  display specific signals (i.e. non SPI) for STM32F103C8T6 (Wire colour)
-#define TFT_DC        PA0      //   (Green) 
-#define TFT_CS        PA1      //   (Orange) 
-#define TFT_RST       PA2      //   (Yellow)
+Additional  display specific signals (i.e. non SPI) for STM32F103C8T6 (Wire colour)
+TFT_DC        PA0                 (Green) 
+TFT_CS        PA1                 (Orange) 
+TFT_RST       PA2                 (Yellow)
 
-// Hardware SPI1 on the STM32F103C8T6 *ALSO* needs to be connected and pins are as follows.
-//
-// SPI1_NSS  (PA4) (LQFP44 pin 14)    (n.c.)
-// SPI1_SCK  (PA5) (LQFP44 pin 15)    (Brown)
-// SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
-// SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
+Hardware SPI1 on the STM32F103C8T6 *ALSO* needs to be connected and pins are as follows.
+
+SPI1_NSS  (PA4) (LQFP44 pin 14)    (n.c.)
+SPI1_SCK  (PA5) (LQFP44 pin 15)    (Brown)
+SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
+SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 
 ...and of course a red wire for the 3v3 supply and a black for GND.
