@@ -4,7 +4,7 @@ How to construct an STM32-O-Scope.
 
 Bill of materials. 
 
-1) Any STM32F103XXXX board will be suitable, but if you want to keep costs down, go for the STM32F103C8XX series as they are [available for around $5 US - shipped from China](http://www.ebay.com/sch/i.html?_sacat=0&_nkw=stm32f103+board&_sop=15&_frs=1) - the "maple mini" boards are a few cents more but they have more flash. 
+1) Any STM32F103XXXX board will be suitable, but if you want to keep costs down, go for the STM32F103C8XX series as they are [available for around $5 US - shipped from China](http://www.ebay.com/sch/i.html?_sacat=0&_nkw=stm32f103+board&_sop=15&_frs=1) - the "maple mini" boards are a few cents more but they have more flash, which is not needed for this build could be useful if you wish to add more features or re-purpose the board later. 
 
 2) Any ILI9341 based 240 x 320 display (actually other displays would work, but you would need to change the code to suit). [Ebay Search](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=ILI9341&_sop=15) 
    The board I built the prototype with has a touch panel, but I haven't added touch to the build (yet). 
@@ -16,3 +16,21 @@ Bill of materials.
 5) The latest build of the Arduino STM32 software see [here](http://stm32duino.com/index.php?sid=6935d3fbf586537989c56f11ac8e2b66) for details. 
 
 6) The sketch from [here](https://github.com/pingumacpenguin/STM32-O-Scope). 
+
+Construction consists of wiring up the STM board to the programmer and the display, exact pinouts will depend on which boards you are using. 
+
+I used the following wiring colours for the display.
+[code]
+// Additional  display specific signals (i.e. non SPI) for STM32F103C8T6 (Wire colour)
+#define TFT_DC        PA0      //   (Green) 
+#define TFT_CS        PA1      //   (Orange) 
+#define TFT_RST       PA2      //   (Yellow)
+
+// Hardware SPI1 on the STM32F103C8T6 *ALSO* needs to be connected and pins are as follows.
+//
+// SPI1_NSS  (PA4) (LQFP44 pin 14)    (n.c.)
+// SPI1_SCK  (PA5) (LQFP44 pin 15)    (Brown)
+// SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
+// SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
+[/code]
+...and of course a red wire for the 3v3 supply and a black for GND.
