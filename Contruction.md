@@ -40,3 +40,5 @@ SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
 SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 
 ...and of course a red wire for the 3v3 supply and a black for GND.
+
+The analog input is on pin PB0 and a test signal (PWM) is on PB1
