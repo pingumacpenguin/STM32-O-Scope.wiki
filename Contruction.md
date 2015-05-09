@@ -1,4 +1,4 @@
-How to construct an STM32-O-Scope. 
+How to construct an STM32-[O](https://www.youtube.com/watch?v=MyqZf8LiWvM)-Scope. 
 
 !["O" Building and O'Scope](https://lh6.googleusercontent.com/-N4HqpfcJpLk/VU32wnAmQ1I/AAAAAAAACKg/pHfGWkqAXD8/w951-h713-no/IMG_0330.JPG)
 
@@ -44,3 +44,5 @@ SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 The LCD backlight should be connected to whatever signal is appropriate, some board have a transistor to drive the backlight, others don't. NOTE: If your display does not have a transistor to control the backlight, the pins on the STM32F103 can't directly drive the 80mA required for the LEDs at full brightness, but will manage about 40% duty cycle on a PWM pin, this obviously makes for a dimmer display. 
 
 The analog input is on pin PB0 and a test signal (PWM approx 500Hz) is on PB1 
+
+NOTE: The free hamburger give away toy ["O"](https://www.youtube.com/watch?v=MyqZf8LiWvM) is optional. 
