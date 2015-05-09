@@ -17,6 +17,12 @@ Bill of materials.
 
 6) The sketch from [here](https://github.com/pingumacpenguin/STM32-O-Scope). 
 
+Optional.
+
+A [probe](http://www.ebay.com/itm/P6100-DC-100MHz-Oscilloscope-Scope-Clip-Probe-100MHz-For-Tektronix-HP-new-SC-/251751686304?pt=LH_DefaultDomain_0&hash=item3a9d91e0a0) and a [BNC Socket](http://www.ebay.com/itm/BNC-KE-Female-50-ohm-BNC-Socket-All-Copper-For-Welding-Pcb-Board-good-quality-/231533735993?pt=LH_DefaultDomain_0&hash=item35e87c7039).
+
+These are not strictly necessary, but they do give the project a more professional look. The probe also includes a 10x attenuator, but its actual effect would have to be determined by experimentation. 
+
 Construction consists of wiring up the STM board to the programmer and the display, exact pinouts will depend on which boards you are using. 
 
 I used the following wiring colours for the display.
