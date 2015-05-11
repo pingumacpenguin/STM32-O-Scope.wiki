@@ -10,7 +10,7 @@ http://www.gnuplotting.org/plotting-data/
 
 ![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-O-Scope.jpg)
 
-Plot of PWM output on test pin of my STM32-O-Scope - from this we can estimate the PWM period... I make it about 549.199 Hz
+Here is a JPEG of a plot of the PWM output on the test pin of my STM32-O-Scope - from this it is possible to estimate the PWM period... I make it about 549.199 Hz
 
 
 The above took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
