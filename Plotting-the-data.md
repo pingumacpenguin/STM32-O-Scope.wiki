@@ -1,4 +1,8 @@
-The output of the serial command is a list of number pairs where the first value is a time offset since the trigger event, and the second value is the raw output value of the ADC. 
+If you have compiled the sketch with serial support, you can control the scope with some simple serial commands. 
+
+The "s" command will spit out the contents of the data buffer (all of the most recent samples). 
+
+The output of the serial "s" command is a list of number pairs where the first value is a time offset since the trigger event, and the second value is the raw output value of the ADC. 
 
 The scope is too simple to know the attenuation factor you are using, so it makes no sense to scale these values in the scope software, you can use your plotting software to do this for you. 
 
