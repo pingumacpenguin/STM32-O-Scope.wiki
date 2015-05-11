@@ -32,9 +32,9 @@ Here is a JPEG of a plot of the same set of data from the PWM output on the test
 ![](https://lh6.googleusercontent.com/-9sgywwUCWd4/VVD-veg5y9I/AAAAAAAACNw/CRdvdXyzTLI/w1213-h649-no/STM32-O-ScopeRealProbe.jpg)
 
 
-You can see a lot more detail in the plots than the screen shot.
+You can see a lot more detail in the plots than the screen shot. For example the second shot shows noticeably less noise than the first. 
 
-The above plot took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
+The above plot took only two commands in gnuplot to render - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot as follows. 
 
 `gnuplot> set style line 1 lc rgb '#05FA26' lt 1 lw 1 pt 7 ps 1.5   # --- Set line style 1 as hex colour green`
 
