@@ -33,8 +33,8 @@ The above plot took two lines in gnuplot - I pasted the serial output lines in t
 
 ... as I said... very simple. You can add titles, labels, change the scaling, plot a subset of the data and use all manner of other enhancements and gnuplot tricks, but I'll leave that up to you. 
 
-The first suggestion would be to zoom in on the plot... try something like... 
+The first suggestion while experimenting would be to zoom in on the plot... try something like... 
 
 `plot [100:1000] 'STM32-O-Scope1.csv' with lines ls 1`
 
-To see samples 100 to 1000...
+To see samples 100 to 1000...  now all that fuzz starts to make sense. 
