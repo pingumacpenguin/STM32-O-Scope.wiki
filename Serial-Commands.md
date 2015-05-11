@@ -4,8 +4,9 @@ You must have the compiled the sketch with the -DSERIAL_USB flag, so for example
 
 **genericSTM32F103C.menu.upload_method.STLinkMethod.build.upload_flags=-DCONFIG_MAPLE_MINI_NO_DISABLE_DEBUG=1 -DSERIAL_USB**
 
-The following commands are currently available. Note that they are case sensitive. 
+If you enter an unrecognised command the serial console will respond with "Unknown Command."
 
+The following commands are currently available. Note that they are case sensitive.
 Command 
 
 s -> Serial. Turns serial sample output on/off
@@ -25,5 +26,7 @@ r -> Right Scroll viewport.
 l -> Left scroll viewport. 
 
 e -> Increment Edge detect type. 0 = both, 1 = negative, 2 = positive. 
+
+.. so for example if you hit "s"<Enter> on the console you should get back a long table of numbers. 
 
 Using the s command allows you to spit out a set of data pairs, the first (x) value is the time offset from the start of the trace (in microseconds) the secnd value is the raw data from the ADC.
