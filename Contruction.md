@@ -49,7 +49,7 @@ SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 
 ...and of course a (red) wire for the display 3v3 supply and a (black) wire for GND.
 
-The LCD backlight should be connected to whatever signal is appropriate, some board have a transistor to drive the backlight, others don't. NOTE: If your display does not have a transistor to control the backlight, the pins on the STM32F103 can't directly drive the 80mA required for the LEDs at full brightness, but will manage about 40% duty cycle on a PWM pin, this obviously makes for a dimmer display. 
+The LCD backlight should be connected to whatever signal is appropriate, some ILI9341 boards have a transistor to drive the backlight, others don't. NOTE: If your display does not have a transistor to control the backlight, the pins on the STM32F103 can't directly drive the 80mA required for the LEDs at full brightness, but will manage about 40% duty cycle on a PWM pin, this obviously makes for a dimmer display. 
 
 The analog input is on pin PB0 and a test signal (PWM approx 500Hz) is on PB1 
 
