@@ -1,4 +1,4 @@
-# Welcome to the STM32-O-Scope Wiki.
+# The STM32-O-Scope Wiki.
 
 ![Big mess o' wires and a real oscilloscope.](https://lh4.googleusercontent.com/-aVD7MjMca6U/VUzV926XMlI/AAAAAAAACEo/c66tyIPhrP4/w535-h713-no/IMG_0108.JPG)
 
