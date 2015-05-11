@@ -17,6 +17,7 @@ Here is a JPEG of a plot of the PWM output on the test pin of my STM32-O-Scope -
 The above took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
 
 `gnuplot> set style line 1 lc rgb '#05FA26' lt 1 lw 1 pt 7 ps 1.5   # --- Set line style 1 as hex colour green`
+
 `gnuplot> plot 'STM32-O-Scope1.csv' with lines ls 1 # --- Plot our graph with lines of line style 1`
 
 ... as I said... very simple. You can add titles, labels, change the scaling, plot a subset of the data and use all manner of other enhancements and gnuplot tricks, but I'll leave that up to you. 
