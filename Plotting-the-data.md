@@ -4,6 +4,8 @@ The scope is too simple to know the attenuation factor you are using, so it make
 
 I use gnuplot to show the data, but you can use Excel or whatever meets your needs. 
 
+GnuPlot is available for Mac, Linux and Windows here => http://www.gnuplot.info/ 
+
 There are lots of good tutorials for gnuplot, but it is actually very simple to use. 
 
 http://www.gnuplotting.org/plotting-data/
