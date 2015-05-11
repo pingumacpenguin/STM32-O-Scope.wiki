@@ -10,10 +10,13 @@ http://www.gnuplotting.org/plotting-data/
 
 ![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-O-Scope.jpg)
 
+Plot of PWM output on test pin of my STM32-O-Scope - from this we can estimate the PWM period... I make it about 549.199 Hz
+
+
 For example the above took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
 
-**gnuplot> set style line 1 lc rgb '#05FA26' lt 1 lw 1 pt 7 ps 1.5   # --- green**
+`**gnuplot> set style line 1 lc rgb '#05FA26' lt 1 lw 1 pt 7 ps 1.5   # --- green**`
 
-**gnuplot> plot 'STM32-O-Scope1.csv' with lines ls 1**
+`**gnuplot> plot 'STM32-O-Scope1.csv' with lines ls 1**`
 
 ... as I said... very simple. You can add titles, labels, change the scaling, plot a subset of the data and use all manner of other enhancements and gnuplot tricks, but I'll leave that up to you. 
