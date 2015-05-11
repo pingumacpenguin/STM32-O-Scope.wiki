@@ -1,0 +1,10 @@
+The output of the serial command is a list of number pairs where the first value is a time offset since the trigger event, and the second value is the raw output value of the ADC. 
+
+The scope is too simple to know the attenuation factor you are using, so it makes no sense to scale these values in the scope software, you can use your plotting software to do this for you. 
+
+I use gnuplot to show the data, but you can use Excel or whatever meets your needs. 
+
+There are lots of good tutorials for gnuplot, but it is actually very simple to use. 
+
+http://www.gnuplotting.org/plotting-data/
+
