@@ -9,7 +9,7 @@ If you enter an unrecognised command the serial console will respond with "Unkno
 The following commands are currently available. Note that they are case sensitive.
 Command 
 
-s -> Serial. Turns serial sample output on/off
+s -> Serial. Returns the current sample buffer. 
 
 h -> Hold. Turns triggering on/off
 
