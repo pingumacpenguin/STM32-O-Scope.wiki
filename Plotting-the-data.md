@@ -10,6 +10,12 @@ There are lots of good tutorials for gnuplot, but it is actually very simple to 
 
 http://www.gnuplotting.org/plotting-data/
 
+Lets look at a real world example. Take the following screen full of data as captured by the scope. 
+
+![](https://lh3.googleusercontent.com/-y1anXcV1QU8/VVCqSr6lhVI/AAAAAAAACNM/4KRBWnCpIHk/w936-h713-no/STM32-O-ScopeScreen.jpg)
+
+We can render this in GnuPlot and see a lot more detail. You will also notice that the aliasing on the 320x240 screen becomes pretty obvious. This is one respect where an analogue oscilloscope is arguably better than a digital one. On the analogue scope you would see an obvious fuzz of lines, but the limited resolution and lack of ant-aliasing in our plotting leaves us with a jagged plot that is markedly different from the actual data. 
+
 ![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-O-Scope.jpg)
 
 Here is a JPEG of a plot of the PWM output on the test pin of my STM32-O-Scope - from this it is possible to estimate the PWM period... I make it about 549.199 Hz which is not what is stated on the leaflabs help pages but interestingly agrees with this comment. http://forums.leaflabs.com/topic.php?id=9339
