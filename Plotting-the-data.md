@@ -8,3 +8,4 @@ There are lots of good tutorials for gnuplot, but it is actually very simple to 
 
 http://www.gnuplotting.org/plotting-data/
 
+![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-O-Scope.jpg)
