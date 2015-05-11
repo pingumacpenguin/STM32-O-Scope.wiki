@@ -16,14 +16,25 @@ Lets look at a real world example. Take the following screen full of data as cap
 
 We can render this in GnuPlot and see a lot more detail. You will also notice that the aliasing on the 320x240 screen becomes pretty obvious. This is one respect where an analogue oscilloscope is arguably better than a digital one. On the analogue scope you would see an obvious fuzz of lines, but the limited resolution and lack of ant-aliasing in our plotting leaves us with a jagged plot that is markedly different from the actual data. 
 
-![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-O-Scope.jpg)
 
-Here is a JPEG of a plot of the PWM output on the test pin of my STM32-O-Scope - from this it is possible to estimate the PWM period... I make it about 549.199 Hz which is not what is stated on the leaflabs help pages but interestingly agrees with this comment. http://forums.leaflabs.com/topic.php?id=9339
+![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-
+O-Scope.jpg)
 
-The above took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
+
+Here is a JPEG of a plot of the same set of data from the PWM output on the test pin of my STM32-O-Scope - from this it is possible to estimate the PWM period... I make it about 549.199 Hz which is not what is stated on the leaflabs help pages but interestingly agrees with this comment. http://forums.leaflabs.com/topic.php?id=9339
+
+You can see a lot more detail in the plot than the screen shot.
+
+The above plot took two lines in gnuplot - I pasted the serial output lines in to a file called STM32-O-Scope1.csv then ran gnuplot... 
 
 `gnuplot> set style line 1 lc rgb '#05FA26' lt 1 lw 1 pt 7 ps 1.5   # --- Set line style 1 as hex colour green`
 
 `gnuplot> plot 'STM32-O-Scope1.csv' with lines ls 1 # --- Plot our graph with lines of line style 1`
 
 ... as I said... very simple. You can add titles, labels, change the scaling, plot a subset of the data and use all manner of other enhancements and gnuplot tricks, but I'll leave that up to you. 
+
+The first suggestion would be to zoom in on the plot... try something like... 
+
+`plot [100:1000] 'STM32-O-Scope1.csv' with lines ls 1`
+
+To see samples 100 to 1000...
