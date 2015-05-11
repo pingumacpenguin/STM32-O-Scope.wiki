@@ -6,9 +6,8 @@ In the box is .. a Generic STM32F103RC and ILI9341 display, some wires and a 1Me
 This little project was inspired by [Ray Burnette's $10 Oscilloscope](http://www.hackster.io/rayburne/10-arduino-o-scope).... which in turn came about as a result of efforts to [port the STM32F103 series microcontrollers to the Arduino IDE environment. ](http://stm32duino.com/index.php)
 
 Don't expect a full multi-megaherz scope like the Tektronix in the background of the image above, to emerge on this page, the STM32F103 ADC is only capable of a theoretical maximum resolution of 2MHz and the current software using the Arduino analogRead() function on the STMF103 can only manage about 7us conversion times due to other software overheads. However the sketch improves on this and can currently manage sub 2 microsecond conversions
-![STM32-O-Scope ](https://plus.google.com/u/0/photos?pid=6147600729363547474&oid=111082960064282217370)
 
-![STM32-O-Scope ](https://lh3.googleusercontent.com/-QxQ-r_ugjAI/VU0YNt8MV0I/AAAAAAAACJw/UC8S4WsNTLc/w777-h583-no/IMG_0327.JPG)
+![STM32-O-Scope ](https://lh3.googleusercontent.com/-y1anXcV1QU8/VVCqSr6lhVI/AAAAAAAACNM/4KRBWnCpIHk/w936-h713-no/STM32-O-ScopeScreen.jpg)
 
 It would be possible to get 2MHz from the ADC, but that would require a little more effort. Furthermore if we can manage 2MHz (or even 1MHz) we can observe i2c and similar serial protocols. 
 
