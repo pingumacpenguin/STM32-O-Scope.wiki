@@ -12,7 +12,7 @@ Bill of materials.
 
 3) A [1 Meg Ohm resistor](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=1+meg+ohm+resistor&_sop=15). This gives an attenuation of approximately 50% so if the STM32 ADC voltage is 3.3V we can measure up to around 6.6V - the exact attenuation will depend on a number of factors, so assume a full range of 0 to 6V for the input and you should be safe. 
 
-4) A programmer for your STM32 - I used an ST-Link V2 clone available from the usual suspects, but you can also use a 3.3V USB serial adapter. 
+4) A programmer for your STM32 - I used an [ST-Link V2 clone](http://www.ebay.com/sch/i.html?_from=R40&_sacat=0&_nkw=st-link+v2&_sop=15) available from the usual suspects, but you can also use a [3.3V USB Serial adapter.](http://www.ebay.com/sch/i.html?_odkw=usb+serial+adapter+3v&_sop=15&_osacat=0&_from=R40&_trksid=p2045573.m570.l1313.TR0.TRC0.H0.Xusb+serial+adapter+3.3v.TRS0&_nkw=usb+serial+adapter+3.3v&_sacat=0)
 
 5) The latest build of the Arduino STM32 software see [here](http://stm32duino.com/index.php?sid=6935d3fbf586537989c56f11ac8e2b66) for details. 
 
