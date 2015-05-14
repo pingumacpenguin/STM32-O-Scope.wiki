@@ -24,3 +24,6 @@ Exact construction details I will leave up to your imagination, but here are a f
 
 Lots of hot glue (aka. hot snot) was used to hold everything together.
 
+![](https://lh6.googleusercontent.com/-mnHiVKZ3-To/VVPFf1YVMHI/AAAAAAAACSk/DwG0bWWNbBU/w951-h713-no/IMG_0377.JPG) 
+
+BNC and 1M Ohm attenuation resistor attached to PB0 - Test pin on PB1 attached to the ring in the end of the pigs nose. Scope probe attached to BNC and connected to test signal. It works!
