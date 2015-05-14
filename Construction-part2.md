@@ -27,3 +27,7 @@ Lots of hot glue (aka. hot snot) was used to hold everything together.
 ![](https://lh6.googleusercontent.com/-mnHiVKZ3-To/VVPFf1YVMHI/AAAAAAAACSk/DwG0bWWNbBU/w951-h713-no/IMG_0377.JPG) 
 
 BNC and 1M Ohm attenuation resistor attached to PB0 - Test pin on PB1 attached to the ring in the end of the pigs nose. Scope probe attached to BNC and connected to test signal. It works!
+
+![](https://lh3.googleusercontent.com/-M5CGO7-uWzw/VVUrdT0fi6I/AAAAAAAACV8/uIi0bf6AkmU/w777-h583-no/IMG_0390.JPG)
+
+Add some graphics and off we go... stuffing it in the pig is of course optional.
