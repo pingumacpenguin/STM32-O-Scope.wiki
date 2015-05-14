@@ -8,9 +8,19 @@ You will also need a display. Again these are available for not very much from e
 
 ![](https://lh6.googleusercontent.com/-rH9T35Xf4l4/VS-0sevo_tI/AAAAAAAACCY/23iy8jPtfDg/w951-h713-no/IMG_0172.JPG)
 
+Ignore the Nokia display in the picture, you could use one of those, but the resolution really isn't up to much. I opted for an ILI9341 display, although this is only 240 x 320, but it is colour. 
+
 ![](https://lh6.googleusercontent.com/-NdBz7TJesHk/VS-0rFF-73I/AAAAAAAACCQ/yQzSBV6m3_M/w951-h713-no/IMG_0170.JPG)
 
-You can also use a serial USB converter as per the image below.
+You can also use a serial USB converter to program the STM32F103 as per the image below.
 
 ![](https://lh6.googleusercontent.com/-2Ppf9VOG0pM/VODYs93rguI/AAAAAAAAB9E/HcJdQEg-L3w/w951-h713-no/RIMG0604.JPG)
+
+Exact construction details I will leave up to your imagination, but here are a few picture from my "Pig Scope" build to fire up your imagination. The pig in question is a squeaky dog toy from the local Poundstretchers shop, which I picket up while looking for a suitable locking food container to put my prototype in. 
+
+![](https://lh6.googleusercontent.com/-BUz5rM3B5JI/VVPCLprqN0I/AAAAAAAACQY/paT_I0aLEbY/w951-h713-no/IMG_0359.JPG)
+
+![](https://lh6.googleusercontent.com/-kCEecRZ1MOg/VVPEXU84vhI/AAAAAAAACRw/MgiUhP6dCMs/w951-h713-no/IMG_0370.JPG)
+
+Lots of hot glue (aka. hot snot) was used to hold everything together.
 
