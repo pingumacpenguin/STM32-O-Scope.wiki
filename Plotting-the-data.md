@@ -48,4 +48,23 @@ The first suggestion while experimenting would be to zoom in on the plot... try 
 
 To see samples 100 to 1000...  and all that fuzz will start to make sense. 
 
+Here is a slightly more sophisticated gnuplot script which adds labels and titles.
+
+`# Gnuplot script file for plotting data in file "serial3.csv"
+# This file is called serial3.gplot
+set   autoscale                        # scale axes automatically
+unset log                              # remove any log-scaling
+unset label                            # remove any previous labels
+set xtic auto                          # set xtics automatically
+set ytic auto                          # set ytics automatically
+set title "STM32 Oscilloscope plot"
+set xlabel "Time (microseconds)"
+set ylabel "Signal (mV)"
+set linestyle  2 linetype rgb "green"
+plot "serial3.dat" using 1:2 title 'Channel 1' with lines linetype 2
+plot [1000:1100] "serial3.dat" using 1:2 title 'Channel 1' with linespoints linetype 2
+`
+
+
 Now would seem like a good time to read the GnuPlot manual http://www.gnuplot.info/docs_5.0/gnuplot.pdf 
+
