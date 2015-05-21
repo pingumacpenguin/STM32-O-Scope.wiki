@@ -48,7 +48,7 @@ The first suggestion while experimenting would be to zoom in on the plot... try 
 
 To see samples 100 to 1000...  and all that fuzz will start to make sense. 
 
-Here is a slightly more sophisticated gnuplot script which adds labels and titles.
+Here is a slightly more sophisticated gnuplot script which plots a file called "serial3.dat" and adds labels and titles.
 
 `# Gnuplot script file for plotting data in file "serial3.csv"`
 
