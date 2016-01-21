@@ -18,4 +18,4 @@ What the scope can do so far?.. Trigger (sort of). Scale the input. Change timeb
 
 What can't it do? Well, the triggering requires more work, the sampling should be changed to use DMA and its speed increased to the maximum possible rate, and as it stands, it is limited to relatively low signal levels as the attenuator is a simple 1M Ohm resistor. However considering the pocket money price it is a pretty useful educational and practical tool. 
 
-How do I make one? Follow the instructions > https://github.com/pingumacpenguin/STM32-O-Scope/wiki/Contruction
+How do I make one? Follow the instructions > https://github.com/pingumacpenguin/STM32-O-Scope/wiki/Construction
