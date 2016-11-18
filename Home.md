@@ -12,7 +12,7 @@ Don't expect a full multi-megaherz scope like the Tektronix in the background of
 
 It would be possible to get 2MHz from the ADC, but that would require a little more effort. Furthermore if we can manage 2MHz (or even 1MHz) we can observe i2c and similar serial protocols. 
 
-Mainly though, this project aims to show off what is possible with the STM32F103C8T6 which is available for a few dollars in a number of PCB formats on line.
+Mainly though, this project aims to show off what is possible with the STM32F103C8T6 which is available for a few dollars in a number of PCB formats online.
 
 What the scope can do so far?.. Trigger (sort of). Scale the input. Change timebase. Sample 6K+ analog samples per event. Hold the image of the samples, and spit out the samples on the USB serial port. This last feature is probably the most interesting. 
 
