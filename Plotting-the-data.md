@@ -24,7 +24,6 @@ We can render this in GnuPlot and see a lot more detail. You will also notice th
 ![](https://lh6.googleusercontent.com/-q5C6cLU27T4/VVCjg3j2LaI/AAAAAAAACM4/4Ni0_B-myyI/w942-h504-no/STM32-
 O-Scope.jpg)
 
-
 Here is a JPEG of a plot of the same set of data from the PWM output on the test pin of my STM32-O-Scope - from this it is possible to estimate the PWM period... I make it about 549.199 Hz which is not what is stated on the leaflabs help pages but interestingly agrees with this comment. http://forums.leaflabs.com/topic.php?id=9339
 
 ... and for comparison, a plot of the data from the scope after I used a real oscilloscope probe in place of the jumper wire. 
