@@ -44,7 +44,7 @@ The first suggestion while experimenting would be to zoom in on the plot... try 
 
 `plot [100:1000] 'STM32-O-Scope1.csv' with lines ls 1`
 
-To see samples 100 to 1000...  and all that fuzz will start to make sense. 
+.. which will let you see samples 100 to 1000...  and all that fuzz will start to make sense. 
 
 Here is a slightly more sophisticated gnuplot script which plots a file called "serial3.dat" and adds labels and titles.
 
