@@ -44,7 +44,7 @@ SPI1_NSS  (PA4) (LQFP44 pin 14)    (n.c.)
 
 SPI1_SCK  (PA5) (LQFP44 pin 15)    (Brown)
 
-SPI1_MOSO (PA6) (LQFP48 pin 16)    (White)
+SPI1_MISO (PA6) (LQFP48 pin 16)    (White)
 
 SPI1_MOSI (PA7) (LQFP48 pin 17)    (Grey)
 
